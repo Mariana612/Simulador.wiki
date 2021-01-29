@@ -56,6 +56,16 @@ El shell sort es un algoritmo de ordenamiento de datos. En este caso se utilizó
 ### Quick Sort
 El quick Sort, similar a varios algoritmos de ordenamiento, se basa en ir dividiendo los datos en mitades de manera que un dato no se tiene que comparar con todos los datos de la lista, sino que se va comparando con un parte de ellos que se define al efectuar la partición. El quick sort Elije un dato, que en nuestro caso es el último, para efectuar la partición y posteriormente dentro de esa partición  se van efectuando recursivamente más particiones hasta que la lista quede completamente ordenada. En este caso el ordenamiento, utilizando este código, se hizo de forma ascendente (menor a mayor).
 
+## Ejemplos de Corridas
+
+### Creación de Nodos con valor asociado
+
+![](https://ibb.co/wWR9jbW)
+Se crea un grafo y se comienzan a insertar nodos
+
+###Creación de conexiones entre nodos
+
+
 ## Problemas Encontrados
 - La codificación de los grafos, en un principio fue complicado de plantear. Además internet cuenta con muchísima información sobre estos, tanta que entre sitio y sitio discrepan en el modo de implementar un grafo. Además, dentro del mismo grupo había diferentes opiniones sobre cómo implementar el grafo para modelar el problema descrito.
 - El algoritmo de Dijkstra presentó diversas complicaciones, entre ellas, la implementación y el planteamiento en general fue complejo, sin embargo ayudaron varios videos aportados por los tutores de la materia. A pesar de estos videos, una vez implementado el algoritmo, este presentó varios problemas que poco a poco fueron solucionándose, mediante el estudio del mismo algoritmo y el planteamiento de diversas pruebas.
