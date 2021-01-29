@@ -58,17 +58,35 @@ El quick Sort, similar a varios algoritmos de ordenamiento, se basa en ir dividi
 
 ## Ejemplos de Corridas
 
+### Grafo utilizado para las pruebas a la clase Grafo
+
+[![](https://i.postimg.cc/T3hKzSbq/Whats-App-Image-2021-01-28-at-23-19-50.jpg)](https://postimg.cc/v4F8903c)
+
 ### Creación de Nodos con valor asociado
 
 [![](https://i.postimg.cc/ZRWv6Qb5/Pruebas1.png)](https://postimg.cc/S2pKhDYB)
 
 Se crea un grafo y se comienzan a insertar nodos
 
-###Creación de conexiones entre nodos
+### Creación de conexiones entre nodos
 
 [![](https://i.postimg.cc/vH0MdZ7C/Pruebas1.png)](https://postimg.cc/svGbYyNJ)
 
 Se crean conexiones entre los nodos de un grafo
+
+### Pruebas a los dos algoritmos de ordenamiento
+
+[![](https://i.postimg.cc/jd5mPQNk/Pruebas1.png)](https://postimg.cc/BtrmGFmx)
+[![](https://i.postimg.cc/qRJj04xZ/Pruebas1.png)](https://postimg.cc/sBLp4F8p)
+
+En base a los nodos utilizados de prueba anteriores, se ordenan utilizando ambos algoritmos
+
+### Pruebas al Algoritmo de Dijkstra
+
+[![](https://i.postimg.cc/ZqMxkp00/Pruebas1.png)](https://postimg.cc/qt23ytsd)
+[![](https://i.postimg.cc/FFcgqfvs/Pruebas1.png)](https://postimg.cc/jCx7nSCG)
+
+En base a los nodos utilizados anteriormente se corrieron los algoritmos de dijkstra y la distancia mínima utilizada entre estos da igual.
 
 
 ## Problemas Encontrados
