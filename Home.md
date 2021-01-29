@@ -37,7 +37,7 @@ El modo Diseño debe permitir la creación de resistencias o fuentes de poder po
 El modo simulación debe de mostrar, cuando se mantenga el mouse sobre un nodo electrónico, el voltaje y la corriente eléctrica que pasa a través de ese nodo. También se debe de dar la posibilidad al usuario de observar el camino de mayor tensión o de menor tensión entre dos nodos cualesquiera que este elija. Esto se debe de aplicar utilizando el algoritmo de Dijkstra. Finalmente se le debe de mostrar al usuario en orden ascendente y descendente los nombres de los componentes que este utilizó durante la creación del circuito. Para esto se deben utilizar dos algoritmos diferentes del Selection Sort y el Bubble Sort; uno para el ordenamiento ascendente y otro para el ordenamiento descendiente. 
 El modo Importación ó Exportación debe de permitir al usuario exportar en un archivo txt su circuito eléctrico, y además también le permitirá importar un circuito desde un archivo txt y representarlo de manera correcta.
 
-##Diagrama de Clases
+## Diagrama de Clases
 
 ## Descripción de las estructuras de datos desarrolladas
 
@@ -53,8 +53,8 @@ Shell Sort: El shell sort es un algoritmo de ordenamiento de datos. En este caso
 
 Quick Sort: El quick Sort, similar a varios algoritmos de ordenamiento, se basa en ir dividiendo los datos en mitades de manera que un dato no se tiene que comparar con todos los datos de la lista, sino que se va comparando con un parte de ellos que se define al efectuar la partición. El quick sort Elije un dato, que en nuestro caso es el último, para efectuar la partición y posteriormente dentro de esa partición  se van efectuando recursivamente más particiones hasta que la lista quede completamente ordenada. En este caso el ordenamiento, utilizando este código, se hizo de forma ascendente (menor a mayor).
 
-##Problemas Encontrados
--La codificación de los grafos, en un principio fue complicado de plantear. Además internet cuenta con muchísima información sobre estos, tanta que entre sitio y sitio discrepan en el modo de implementar un grafo. Además, dentro del mismo grupo había diferentes opiniones sobre cómo implementar el grafo para modelar el problema descrito.
+## Problemas Encontrados
+- La codificación de los grafos, en un principio fue complicado de plantear. Además internet cuenta con muchísima información sobre estos, tanta que entre sitio y sitio discrepan en el modo de implementar un grafo. Además, dentro del mismo grupo había diferentes opiniones sobre cómo implementar el grafo para modelar el problema descrito.
 - El algoritmo de Dijkstra presentó diversas complicaciones, entre ellas, la implementación y el planteamiento en general fue complejo, sin embargo ayudaron varios videos aportados por los tutores de la materia. A pesar de estos videos, una vez implementado el algoritmo, este presentó varios problemas que poco a poco fueron solucionándose, mediante el estudio del mismo algoritmo y el planteamiento de diversas pruebas.
 ## Lecciones Aprendidas
 -Los grafos pueden utilizarse para modelar situaciones reales, de manera práctica y que requiere un mínimo estudio de estos
