@@ -61,9 +61,14 @@ El quick Sort, similar a varios algoritmos de ordenamiento, se basa en ir dividi
 ### Creación de Nodos con valor asociado
 
 [![](https://i.postimg.cc/ZRWv6Qb5/Pruebas1.png)](https://postimg.cc/S2pKhDYB)
+
 Se crea un grafo y se comienzan a insertar nodos
 
 ###Creación de conexiones entre nodos
+
+[![](https://i.postimg.cc/vH0MdZ7C/Pruebas1.png)](https://postimg.cc/svGbYyNJ)
+
+Se crean conexiones entre los nodos de un grafo
 
 
 ## Problemas Encontrados
