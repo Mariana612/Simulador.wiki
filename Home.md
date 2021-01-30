@@ -98,9 +98,11 @@ En base a los nodos utilizados anteriormente se corrieron los algoritmos de dijk
 - El algoritmo de Dijkstra presentó diversas complicaciones, entre ellas, la implementación y el planteamiento en general fue complejo, sin embargo ayudaron varios videos aportados por los tutores de la materia. A pesar de estos videos, una vez implementado el algoritmo, este presentó varios problemas que poco a poco fueron solucionándose, mediante el estudio del mismo algoritmo y el planteamiento de diversas pruebas.
 - El mecanismo de drag and drop dio varios porblemas al inicio, debido a que en pygame los elementos que se muestran en pantalla son imagenes que se pintan en el fondo del programa. Por lo que si se quiere mover un elemento en la pantalla, se tiene que repintar el fondo de la pantalla y repintar todos los elementos mostrados. Para solucionar dicho porblema se tuvo que crear una funcion que se encargaba de pintar todos los elementos nuevamente.
 - Para utilizar el algoritmo de Dijkstra se tenia que utilizar las uniones del modo diseño como nodo. No obstante, este planteamiento fue altamente complejo y tomo varios intentos para lograr obtener los resultados deseados. 
+- Al iniciar e lcodigo no se sabia como guardar objetos en el formato JSON. Con este objetivo se debe de  que crear una función que guarde los atributos de la clase en un diccionario para y para cargar los objetos del JSON hay que reconstruir los objetos con los atributos guardados
 
 ## Lecciones Aprendidas
 - Los grafos pueden utilizarse para modelar situaciones reales, de manera práctica y que requiere un mínimo estudio decss estos. Además permite almacenar información de manera muy dinámica y fácil de acceder.
 - Por otro lado el algoritmo de Dijkstra, requiere de un estudio mayor, y es relativamente complejo de plantear y codificar, sin embargo, después de un análisis de dicho código, y una amplia búsqueda de información en internet, se simplificó su aplicación bastante.
-- La programacion recursiva es una herramienta util para la resolucion de ciertos problemas. Este esitlo de programacion fue util para poder realizar la funcion que convertia las uniones en nodos.  
+- La programacion recursiva es una herramienta util para la resolucion de ciertos problemas. Este esitlo de programacion fue util para poder realizar la funcion que convertia las uniones en nodos. 
+
 
