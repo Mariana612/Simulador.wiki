@@ -96,6 +96,9 @@ En base a los nodos utilizados anteriormente se corrieron los algoritmos de dijk
 ## Problemas Encontrados
 - La codificación de los grafos, en un principio fue complicado de plantear. Además internet cuenta con muchísima información sobre estos, tanta que entre sitio y sitio discrepan en el modo de implementar un grafo. Además, dentro del mismo grupo había diferentes opiniones sobre cómo implementar el grafo para modelar el problema descrito.
 - El algoritmo de Dijkstra presentó diversas complicaciones, entre ellas, la implementación y el planteamiento en general fue complejo, sin embargo ayudaron varios videos aportados por los tutores de la materia. A pesar de estos videos, una vez implementado el algoritmo, este presentó varios problemas que poco a poco fueron solucionándose, mediante el estudio del mismo algoritmo y el planteamiento de diversas pruebas.
+- El mecanismo de drag and drop dio varios porblemas al inicio, debido a que en pygame los elementos que se muestran en pantalla son imagenes que se pintan en el fondo del programa. Por lo que si se quiere mover un elemento en la pantalla, se tiene que repintar el fondo de la pantalla y repintar todos los elementos mostrados. Para solucionar dicho porblema se tuvo que crear una funcion que se encargaba de pintar todos los elementos nuevamente.
+
 ## Lecciones Aprendidas
 - Los grafos pueden utilizarse para modelar situaciones reales, de manera práctica y que requiere un mínimo estudio de estos. Además permite almacenar información de manera muy dinámica y fácil de acceder.
 - Por otro lado el algoritmo de Dijkstra, requiere de un estudio mayor, y es relativamente complejo de plantear y codificar, sin embargo, después de un análisis de dicho código, y una amplia búsqueda de información en internet, se simplificó su aplicación bastante.
+
