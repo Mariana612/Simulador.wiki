@@ -42,7 +42,7 @@ El modo Importación ó Exportación debe de permitir al usuario exportar en un 
 
 
 ## Descripción de las estructuras de datos desarrolladas
-
+![](https://imgur.com/a/LNpZVX1)
 [![](https://i.postimg.cc/Dz0Yb1NP/Untitled-Diagram.png)](https://postimg.cc/8F8b2fN7)
 
 ### Grafo
