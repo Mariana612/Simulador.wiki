@@ -39,11 +39,9 @@ El modo Importación ó Exportación debe de permitir al usuario exportar en un 
 
 ## Diagrama de Clases
 
-
+![](https://i.imgur.com/LdMdMjj.png)
 
 ## Descripción de las estructuras de datos desarrolladas
-![](https://imgur.com/a/LNpZVX1)
-[![](https://i.postimg.cc/Dz0Yb1NP/Untitled-Diagram.png)](https://postimg.cc/8F8b2fN7)
 
 ### Grafo
 El grafo es una estructura que permite modelar y ordenar datos complejos o simples de manera dinámica y fácil de comprender. En este caso el grafo está modelado para representar un circuito eléctrico. Para efectos de este proyecto se consideró que lo mejor era crear un multigrafo que permitiera más de una conexión entre dos nodos diferentes. Además cada nodo tiene un nombre propio y un valor numérico que es la magnitud de su resistencia o voltaje. Entre cada nodo existe un peso que corresponde a la corriente existente entre nodos. Para implementar el sistema de pesos, cada nodo cuenta con un diccionario que marca entre cuales nodos existe una conexión y cuál sería el peso entre ambos nodos, en caso de que existan varias conexiones entre dos nodos, en vez de registrar un solo valor numérico, se registrará en una lista ordenada de menor a mayor.
